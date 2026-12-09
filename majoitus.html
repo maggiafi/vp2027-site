@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#002066">
+  <meta name="description" content="Voimistelupäivät 2027 -tapahtuman hotellit, hinnat ja varausohjeet.">
+  <title>Voimistelupäivät 2027 — Majoitus</title>
+  <style>
+    :root { --blue-950:#002066; --blue-900:#123b8d; --blue-800:#2458a8; --blue-700:#3979bd; --blue-100:#eff5fb; --ink:#172c52; --muted:#5e6d83; --line:#dce6f1; --paper:#f5f9fd; --white:#fff; --shadow:0 18px 44px rgba(25,54,89,.10); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Garet-Regular","Garet","Aptos","Segoe UI",sans-serif; font-size:16px; line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    h1,h2,h3 { font-family:"BlockW1G-Condensed","Arial Narrow",Impact,sans-serif; line-height:1.08; }
+    .topbar { background:var(--blue-950); color:white; }
+    .topbar-inner { min-height:96px; padding:8px 28px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { display:block; width:88px; height:88px; flex:0 0 auto; }
+    .brand img { display:block; width:100%; height:100%; object-fit:contain; }
+    .nav { display:flex; align-items:center; gap:14px; color:rgba(255,255,255,.85); font-size:13px; font-weight:650; }
+    .nav-cta { padding:10px 16px; border:1px solid rgba(255,255,255,.45); border-radius:99px; }
+    .nav a:hover { color:#ffd443; }
+    .page-hero { background:linear-gradient(125deg,var(--blue-950),var(--blue-800)); color:white; padding:64px 28px 70px; }
+    .page-hero-inner { max-width:1120px; margin:auto; }
+    .eyebrow { margin:0 0 14px; color:#b9d7f2; font-size:12px; font-weight:750; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { margin:0; color:#ffd443; font-size:clamp(42px,7vw,78px); font-weight:750; letter-spacing:-.035em; }
+    h1 span { display:block; margin-top:7px; color:#d8e9f8; font-size:.58em; letter-spacing:.02em; }
+    .hero-intro { max-width:690px; margin:20px 0 0; color:rgba(255,255,255,.87); font-size:clamp(16px,2vw,19px); }
+    main { max-width:1120px; margin:auto; padding:42px 28px 76px; }
+    .hotel-list { display:grid; gap:24px; }
+    .hotel-card { overflow:hidden; border:1px solid var(--line); border-radius:22px; background:white; box-shadow:var(--shadow); }
+    .hotel-head { padding:25px 30px 19px; background:var(--blue-100); border-bottom:1px solid var(--line); }
+    .hotel-head h2 { margin:0; color:var(--blue-950); font-size:clamp(26px,3vw,34px); }
+    .hotel-head p { margin:8px 0 0; color:var(--muted); }
+    .hotel-head .hotel-address { margin-top:5px; color:var(--blue-800); font-size:14px; font-weight:650; }
+    .hotel-body { padding:24px 30px 30px; }
+    .hotel-body p:first-child { margin-top:0; }
+    .table-wrap { overflow-x:auto; margin:18px 0 22px; border:1px solid var(--line); border-radius:14px; }
+    table { width:100%; border-collapse:collapse; min-width:560px; }
+    th,td { padding:12px 14px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+    th { background:#f2f7fc; color:var(--blue-950); font-size:13px; font-weight:750; }
+    td { font-size:14px; }
+    tbody tr:last-child td { border-bottom:0; }
+    .subhead { margin:26px 0 10px; color:var(--blue-950); font-family:inherit; font-size:16px; font-weight:750; }
+    .booking-note { margin:20px 0 0; padding:16px 18px; border-left:4px solid var(--blue-700); border-radius:0 12px 12px 0; background:#f0f6fc; }
+    .booking-note strong { color:var(--blue-950); }
+    .code { display:inline-block; margin-left:4px; padding:2px 9px; border-radius:7px; background:#dceafa; color:var(--blue-950); font-weight:800; letter-spacing:.04em; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:44px; margin-top:8px; padding:0 17px; border-radius:99px; background:var(--blue-950); color:white; font-size:13px; font-weight:700; transition:transform .18s ease,background .18s ease; }
+    .button:hover { transform:translateY(-2px); background:var(--blue-800); }
+    .contact-list { margin:10px 0 0; padding:0; list-style:none; }
+    .contact-list li { margin:5px 0; }
+    .contact-list a,.inline-link { color:var(--blue-800); text-decoration:underline; text-underline-offset:3px; }
+    .back-link { display:inline-flex; margin-top:30px; color:var(--blue-800); font-size:14px; font-weight:700; }
+    .slogan-strip { padding:38px 24px 44px; background:var(--blue-950); color:#ffd443; text-align:center; }
+    .slogan-strip p { margin:0; font-family:"NordminneScript-Regular","Brush Script MT",cursive; font-size:clamp(34px,5vw,52px); line-height:1.1; }
+    footer { background:var(--blue-950); color:white; }
+    .footer-inner { max-width:1208px; margin:auto; padding:32px 28px; display:flex; align-items:center; justify-content:flex-start; gap:30px; }
+    .footer-inner .brand { width:100px; height:100px; }
+    .footer-note { flex:1; color:rgba(255,255,255,.62); font-size:11px; text-align:left; }
+    .footer-note p { margin:0 0 7px; }
+    .footer-organizers { display:block; margin-bottom:9px!important; color:white; font-size:clamp(18px,1.8vw,22px); font-weight:750; line-height:1.2; }
+    .footer-organizer-logos { display:flex; flex:0 0 auto; align-items:center; gap:20px; }
+    .footer-organizer-logos img { display:block; width:auto; max-width:92px; max-height:56px; object-fit:contain; }
+    @media(max-width:650px) {
+      .topbar-inner { min-height:78px; padding:7px 18px; }
+      .brand { width:70px; height:70px; }
+      .page-hero { padding:48px 20px 54px; }
+      main { padding:28px 16px 54px; }
+      .hotel-head { padding:21px 20px 16px; }
+      .hotel-body { padding:20px; }
+      th,td { padding:10px 12px; }
+      .footer-inner { padding:30px 20px; align-items:flex-start; flex-direction:column; gap:18px; }
+      .footer-organizer-logos { gap:18px; }
+    }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition-duration:.01ms!important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="voimistelupaivat-2027.html" aria-label="Voimistelupäivät 2027, etusivu"><img src="assets/voimistelupaivat-2027/Logo5-blue-transparent.png" alt="Voimistelupäivät 2027 · Espoo"></a>
+      <nav class="nav" aria-label="Päävalikko"><a class="nav-cta" href="voimistelupaivat-2027.html#yhteys">Ota yhteyttä <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <p class="eyebrow">Voimistelupäivät 2027 · Espoo</p>
+      <h1>Voimistelupäivät 2027<span>MAJOITUS</span></h1>
+      <p class="hero-intro">Tutustu tapahtuman hotellivaihtoehtoihin, huonehintoihin ja varausohjeisiin. Varaathan huoneen suoraan hotellilta tai hotellin varauslinkistä.</p>
+    </div>
+  </section>
+  <main>
+    <div class="hotel-list">
+      <article class="hotel-card" id="uumen">
+        <header class="hotel-head"><h2>Uumen Hotels Helsinki</h2><p class="hotel-address">Elielinaukio 3, 00100 Helsinki</p><p>Majoitus 10.–13.6.2027 · hinnat huonetta ja yötä kohden</p></header>
+        <div class="hotel-body">
+          <p>Varauksen voi tehdä hotellin verkkosivulla käyttämällä tapahtuman varauskoodia <span class="code">VP2027</span>.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Yö</th><th>Huone</th><th>Ennakkohinta</th><th>Joustava hinta</th></tr></thead>
+            <tbody>
+              <tr><td>10.–11.6.2027</td><td>Single, enintään 1 henkilö</td><td>46 €</td><td>52,90 €</td></tr>
+              <tr><td>10.–11.6.2027</td><td>Double, enintään 2 henkilöä</td><td>56 €</td><td>64,40 €</td></tr>
+              <tr><td>10.–11.6.2027</td><td>Cabin, enintään 4 henkilöä</td><td>70 €</td><td>80,50 €</td></tr>
+              <tr><td>11.–12.6.2027</td><td>Single, enintään 1 henkilö</td><td>50 €</td><td>57,50 €</td></tr>
+              <tr><td>11.–12.6.2027</td><td>Double, enintään 2 henkilöä</td><td>60 €</td><td>69 €</td></tr>
+              <tr><td>11.–12.6.2027</td><td>Cabin, enintään 4 henkilöä</td><td>90 €</td><td>103,50 €</td></tr>
+              <tr><td>12.–13.6.2027</td><td>Single, enintään 1 henkilö</td><td>50 €</td><td>57,50 €</td></tr>
+              <tr><td>12.–13.6.2027</td><td>Double, enintään 2 henkilöä</td><td>60 €</td><td>69 €</td></tr>
+              <tr><td>12.–13.6.2027</td><td>Cabin, enintään 4 henkilöä</td><td>90 €</td><td>103,50 €</td></tr>
+            </tbody>
+          </table></div>
+          <a class="button" href="https://uumenhotels.fi/Helsinki/" target="_blank" rel="noopener noreferrer">Varaa Uumen Hotelsista ↗</a>
+        </div>
+      </article>
+
+      <article class="hotel-card" id="radisson">
+        <header class="hotel-head"><h2>Radisson Blu Espoo</h2><p class="hotel-address">Otaranta 2, Espoo</p><p>Majoitus 11.–13.6.2027 · hinnat huonetta ja yötä kohden</p></header>
+        <div class="hotel-body">
+          <div class="table-wrap"><table>
+            <thead><tr><th>Huone</th><th>Hinta / yö</th></tr></thead>
+            <tbody>
+              <tr><td>Standard yhden hengen huone</td><td>139 €</td></tr>
+              <tr><td>Standard kahden hengen huone</td><td>139 €</td></tr>
+              <tr><td>Standard kahden hengen huone lisävuoteella</td><td>159 €</td></tr>
+            </tbody>
+          </table></div>
+          <p class="booking-note"><strong>Varaaminen:</strong> mainitse kiintiötunnus <span class="code">VP2027</span>. Varaukset tulee tehdä 4.6.2027 klo 16.30 mennessä. Erikoishintaisia huoneita on saatavilla rajoitettu määrä. Koodin voi syöttää myös hotellin verkkovarauksessa.</p>
+          <h3 class="subhead">Yksittäiset huonevaraukset</h3>
+          <ul class="contact-list">
+            <li>Puhelin: <a href="tel:+358300870010">+358 300 870 010</a></li>
+            <li>Sähköposti: <a href="mailto:reservations.finland@radissonblu.com">reservations.finland@radissonblu.com</a></li>
+            <li>Sähköposti: <a href="mailto:reservations.finland@radissonred.com">reservations.finland@radissonred.com</a></li>
+          </ul>
+          <a class="button" href="https://www.radissonhotels.com/fi-fi/" target="_blank" rel="noopener noreferrer">Varaa Radissonilta ↗</a>
+        </div>
+      </article>
+
+      <article class="hotel-card" id="home-hotel-sello">
+        <header class="hotel-head"><h2>Home Hotel Sello</h2><p class="hotel-address">Leppävaarankatu 1, 02600 Espoo</p><p>Majoitus 11.–13.6.2027 · hinnat huonetta ja yötä kohden</p></header>
+        <div class="hotel-body">
+          <p>Tapahtuman järjestäjän nimellä <strong>ALLOT / Espoon Telinetaiturit Ry</strong> on tehty huonekiintiö Home Hotel Selloon.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Huone</th><th>Kiintiö</th><th>1 henkilö</th><th>2 henkilöä</th><th>3 henkilöä</th><th>4 henkilöä</th><th>5 henkilöä</th></tr></thead>
+            <tbody>
+              <tr><td>Standard Twin</td><td>25 huonetta</td><td>210 €</td><td>230 €</td><td>250 €</td><td>–</td><td>–</td></tr>
+              <tr><td>Family</td><td>8 huonetta</td><td>270 €</td><td>270 €</td><td>270 €</td><td>270 €</td><td>290 €</td></tr>
+            </tbody>
+          </table></div>
+          <p>Vieraat voivat tehdä varauksen itse hotellin varauslinkistä.</p>
+          <p><strong>Varausten määräajat:</strong> Standard-huoneet 27.4.2027 mennessä. Family-huoneet 13.5.2027 mennessä.</p>
+          <a class="button" href="https://app.mews.com/distributor/9556cb17-014d-4ad6-957e-af9a00a6c7fd?mewsAvailabilityBlockId=2f41c91c-bddc-4b36-94b4-b4eb00c81b59&amp;mewsStart=2027-06-11&amp;mewsEnd=2027-06-13" target="_blank" rel="noopener noreferrer">Varaa Home Hotel Sellosta ↗</a>
+        </div>
+      </article>
+    </div>
+    <a class="back-link" href="voimistelupaivat-2027.html">← Takaisin etusivulle</a>
+  </main>
+  <section class="slogan-strip" aria-label="Tapahtuman tunnuslause"><p>Espoo liikkuu voimistellen.</p></section>
+  <footer id="yhteys"><div class="footer-inner"><a class="brand" href="voimistelupaivat-2027.html" aria-label="Takaisin etusivulle"><img src="assets/voimistelupaivat-2027/Logo5-blue-transparent.png" alt="Voimistelupäivät 2027 · Espoo"></a><div class="footer-note"><p class="footer-organizers">Järjestäjät Espoon Telinetaiturit ja Olarin Voimistelijat</p><p>10.–13.6.2027 · Espoo</p><p>Kuvat: Jukka Hämeenniemi, Anssi Mäkinen, Linnea Laatikainen, Heidi Lehikoinen ja Sami Ilvonen / Olarin Voimistelijat</p></div><div class="footer-organizer-logos" aria-label="Järjestäjien logot"><img src="assets/voimistelupaivat-2027/ovo-logo-white.png" alt="Olarin Voimistelijat OVO -logo"><img src="assets/voimistelupaivat-2027/estt-logo-white-tight.png" alt="Espoon Telinetaiturit EsTT -logo"></div></div></footer>
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#002066">
+  <meta name="description" content="Voimistelupäivät 2027 kokoaa voimistelun ystävät Espooseen 10.–13. kesäkuuta.">
+  <title>Voimistelupäivät 2027 — Espoo</title>
+  <style>
+    :root {
+      --blue-950: #002066;
+      --blue-900: #123b8d;
+      --blue-800: #2458a8;
+      --blue-700: #3979bd;
+      --blue-500: #82add6;
+      --blue-200: #d6e6f5;
+      --blue-100: #eff5fb;
+      --paper: #fffaf0;
+      --ink: #172c52;
+      --muted: #5e6d83;
+      --line: #e0e6ee;
+      --lime: #ffd443;
+      --coral: #f16351;
+      --palette-navy: #162262;
+      --palette-orange: #db945a;
+      --palette-pink: #d26ec0;
+      --palette-blue: #4a6bc7;
+      --palette-green: #80be70;
+      --palette-navy-light: #2b3d80;
+      --palette-orange-light: #e6ab75;
+      --sport-women: #f5adce;
+      --sport-men: #6ccff6;
+      --sport-team: #bc9dc9;
+      --sport-rhythmic: #fed999;
+      --sport-acro: #ce83a6;
+      --sport-aerobic: #f59688;
+      --sport-teamgym: #b7da9c;
+      --sport-trampoline: #ffe795;
+      --sport-dance: #b0dedb;
+      --sport-special: #a9d8d1;
+      --sport-stara: #c9ccd3;
+      --white: #fff;
+      --radius: 24px;
+      --shadow: 0 24px 70px rgba(25, 54, 89, .12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Garet-Regular", "Garet", "Aptos", "Segoe UI", sans-serif; line-height: 1.55; }
+    h1, h2, h3 { font-family: "BlockW1G-Condensed", "Arial Narrow", Impact, sans-serif; font-stretch: condensed; }
+    a { color: inherit; text-decoration: none; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    .topbar { position: relative; z-index: 5; background: var(--blue-950); color: var(--white); }
+    .topbar-inner { max-width: none; margin: 0; min-height: 0; padding: 8px 24px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { position: relative; display: inline-block; width: 120px; height: 68px; overflow: hidden; flex: 0 0 auto; }
+    .brand img { position: absolute; top: -12px; left: 0; display: block; width: 120px; height: 120px; max-width: none; filter: grayscale(1) brightness(.65) contrast(100) invert(1); mix-blend-mode: screen; }
+    .topbar .brand { width: 100px; height: 100px; overflow: visible; }
+    .topbar .brand img { position: static; width: 100%; height: 100%; max-width: 100%; object-fit: contain; filter: none; mix-blend-mode: normal; }
+    .nav { display: flex; align-items: center; gap: clamp(14px, 2.25vw, 32px); font-size: 13px; font-weight: 650; letter-spacing: .015em; color: rgba(255,255,255,.83); }
+    .nav a { transition: color .2s ease; }
+    .nav a:hover { color: var(--lime); }
+    .nav-cta { padding: 12px 17px; border: 1px solid rgba(255,255,255,.44); border-radius: 99px; color: white; background: transparent; font: inherit; cursor: pointer; }
+    .nav-cta:hover { border-color: var(--lime); }
+    .nav-cta:focus-visible, .contact-close:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+    .contact-dialog { position: fixed; inset: 0; width: min(520px, calc(100% - 32px)); margin: auto; padding: 34px; border: 1px solid rgba(255,255,255,.75); border-radius: 24px; background: var(--paper); color: var(--ink); box-shadow: 0 28px 90px rgba(0,20,65,.35); }
+    .contact-dialog::backdrop { background: rgba(0,20,65,.7); backdrop-filter: blur(4px); }
+    .contact-dialog h2 { margin: 0 42px 18px 0; color: var(--blue-950); font-size: clamp(27px, 5vw, 36px); letter-spacing: -.025em; }
+    .contact-dialog p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.8; }
+    .contact-dialog strong { color: var(--blue-950); }
+    .contact-close { position: absolute; top: 16px; right: 16px; width: 38px; height: 38px; display: grid; place-items: center; border: 0; border-radius: 50%; color: var(--blue-950); background: var(--blue-100); font-size: 25px; line-height: 1; cursor: pointer; }
+    .contact-close:hover { background: var(--blue-200); }
+    .hero { position: relative; overflow: hidden; width: 83.333vw; max-width: 1600px; min-width: 600px; min-height: 300px; margin: 24px auto 0; border-radius: 24px; color: white; background: linear-gradient(122deg, var(--blue-950), var(--blue-800)); isolation: isolate; }
+    .hero::before, .hero::after { content: ""; position: absolute; border: 1px solid rgba(255,255,255,.13); border-radius: 50%; z-index: -1; }
+    .hero::before { width: 440px; height: 440px; right: -70px; top: -230px; border-color: rgba(255,212,67,.32); }
+    .hero::after { width: 340px; height: 340px; right: -10px; top: -174px; border-color: rgba(241,99,81,.35); }
+    .hero-grid { position: absolute; inset: 0; z-index: -1; opacity: .16; background-image: linear-gradient(rgba(255,255,255,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.18) 1px, transparent 1px); background-size: 72px 72px; mask-image: linear-gradient(90deg, transparent 10%, black 100%); }
+    .hero-inner { max-width: 1280px; min-height: 360px; margin: auto; padding: 30px 34px 40px; display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 18px; }
+    .hero-content { min-height: 320px; display: flex; flex-direction: column; }
+    .eyebrow { display: flex; align-items: center; gap: 11px; margin: 0 0 14px; color: var(--lime); text-transform: uppercase; font-size: 10px; font-weight: 750; letter-spacing: .16em; }
+    .eyebrow::before { content: ""; width: 32px; height: 1px; background: currentColor; }
+    h1 { max-width: 730px; margin: 0; font-size: clamp(44px, 5.4vw, 76px); line-height: .9; letter-spacing: -.035em; font-weight: 400; }
+    h1 span { display: block; color: var(--lime); font-family: "NordminneScript-Regular", "Brush Script MT", cursive; font-size: 1.1em; font-style: normal; font-weight: 400; letter-spacing: -.02em; }
+    .hero h1 { max-width: 700px; font-size: clamp(36px, 4.7vw, 64px); line-height: .96; letter-spacing: -.035em; }
+    .hero h1 span { margin-top: 8px; color: var(--lime); font-family: "BlockW1G-Condensed", "Arial Narrow", Impact, sans-serif; font-size: clamp(23px, 2.5vw, 32px); font-weight: 700; letter-spacing: .015em; }
+    .hero-title-main { color: white; font-size: inherit !important; font-family: inherit !important; letter-spacing: inherit !important; white-space: nowrap; }
+    .hero h1 > span:not(.hero-title-main) { color: white; }
+    .hero-slogan { margin: auto 0 0; padding-top: 22px; color: var(--lime); font-family: "NordminneScript-Regular", "Brush Script MT", cursive; font-size: clamp(32px, 3.8vw, 50px); line-height: 1.05; }
+    .hero-copy { max-width: 440px; margin: 16px 0 0; color: rgba(255,255,255,.87); font-size: 16px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 11px; min-height: 44px; padding: 0 17px; border-radius: 99px; font-size: 12px; font-weight: 700; transition: transform .2s ease, background .2s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-light { background: white; color: var(--blue-950); }
+    .button-quiet { border: 1px solid rgba(255,255,255,.4); color: white; }
+    .button svg, .arrow svg { width: 16px; height: 16px; }
+    .hero-art { min-height: 320px; display: grid; place-items: center; position: relative; }
+    .hero-photo-frame { position: relative; display: block; width: min(100%, 450px); height: 300px; margin: 0; overflow: hidden; border: 4px solid rgba(255,255,255,.9); border-radius: 24px; background: var(--blue-800); box-shadow: 0 18px 35px rgba(0,20,65,.24); }
+    .hero-photo { width: 100%; height: 100%; object-fit: cover; object-position: 50% 78%; }
+    .orbit { position: absolute; width: min(23vw, 260px); aspect-ratio: 1; border: 1px solid rgba(255,255,255,.25); border-radius: 50%; }
+    .orbit::before, .orbit::after { content: ""; position: absolute; border: 1px solid rgba(255,255,255,.19); border-radius: 50%; inset: 28px; }
+    .orbit::after { inset: 61px; }
+    .hero-mark { position: relative; width: min(90%, 235px); height: auto; filter: drop-shadow(0 16px 22px rgba(15,38,69,.18)); }
+    .spark { position: absolute; width: 13px; height: 13px; background: var(--coral); border-radius: 50%; box-shadow: 0 0 0 9px rgba(241,99,81,.16); }
+    .spark.one { top: 18%; right: 8%; }
+    .spark.two { bottom: 17%; left: 5%; width: 8px; height: 8px; }
+    .quickbar { position: relative; z-index: 2; width: 83.333vw; min-width: 600px; max-width: 1600px; margin: 18px auto 0; padding: 0; }
+    .quickbar-inner { display: grid; grid-template-columns: repeat(3, 1fr); background: white; box-shadow: var(--shadow); border-radius: 17px; overflow: hidden; }
+    .quick-item { min-height: 100px; padding: 24px 28px; display: flex; align-items: center; gap: 17px; }
+    .quick-item + .quick-item { border-left: 1px solid var(--line); }
+    .quick-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 13px; color: var(--blue-800); background: var(--blue-100); flex: 0 0 auto; }
+    .quick-icon svg { width: 20px; height: 20px; }
+    .quick-label { margin: 0 0 2px; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; }
+    .quick-value { margin: 0; font-size: 15px; font-weight: 720; }
+    .section { max-width: 1208px; margin: auto; padding: 76px 28px; }
+    .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+    .section-kicker { margin: 0 0 10px; color: var(--blue-700); text-transform: uppercase; letter-spacing: .17em; font-size: 10px; font-weight: 800; }
+    h2 { margin: 0; font-size: clamp(34px, 4.5vw, 56px); line-height: 1; letter-spacing: -.055em; font-weight: 720; }
+    .section-intro { max-width: 405px; margin: 0; color: var(--muted); font-size: 15px; }
+    #tapahtuma { padding-top: 48px; padding-bottom: 52px; }
+    #tapahtuma h2 { font-size: clamp(30px, 3.4vw, 46px); }
+    #tapahtuma .section-intro { max-width: 390px; font-size: 14px; line-height: 1.45; }
+    .link-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .info-card { position: relative; isolation: isolate; overflow: hidden; min-height: 122px; padding: 20px 24px; border: 1px solid rgba(255,255,255,.3); border-radius: 20px; display: flex; align-items: center; gap: 16px; text-align: left; box-shadow: 0 8px 18px rgba(12,37,83,.1), inset 0 1px 0 rgba(255,255,255,.22); transition: box-shadow .24s ease, transform .24s ease, border-color .24s ease; }
+    .info-card::before { content: ""; position: absolute; z-index: -1; width: 190px; height: 190px; right: -75px; bottom: -115px; border: 1px solid rgba(255,255,255,.25); border-radius: 50%; background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.2), transparent 68%); transition: transform .3s ease; }
+    .info-card::after { content: "↗"; position: absolute; top: 14px; right: 16px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; color: inherit; background: rgba(255,255,255,.15); font-size: 18px; line-height: 1; transition: transform .24s ease, background .24s ease; }
+    .info-card:hover { transform: translateY(-5px); border-color: rgba(255,255,255,.62); box-shadow: 0 18px 32px rgba(12,37,83,.2), inset 0 1px 0 rgba(255,255,255,.28); }
+    .info-card:hover::before { transform: scale(1.16) translate(-5px,-5px); }
+    .info-card:hover::after { transform: translate(2px,-2px); background: rgba(255,255,255,.25); }
+    .info-card:nth-child(1) { color: #fff; background: linear-gradient(135deg, #002066, #2458a8); }
+    .info-card:nth-child(2) { color: #fff; background: linear-gradient(135deg, #123b8d, #3979bd); }
+    .info-card:nth-child(3) { color: #fff; background: linear-gradient(135deg, #1f4e9f, #4a79bb); }
+    .info-card:nth-child(4) { color: var(--palette-navy); background: linear-gradient(135deg, #6f9fd0, #b4d0eb); }
+    .info-card:nth-child(5) { color: var(--palette-navy); background: linear-gradient(135deg, #8ab5dc, #c8dff1); }
+    .info-card:nth-child(6) { color: var(--palette-navy); background: linear-gradient(135deg, #a8c9e6, #d6e6f5); }
+    .info-card:nth-child(n+4)::after { background: rgba(22,34,98,.08); }
+    .info-card:focus-visible { outline: 3px solid var(--palette-navy); outline-offset: 3px; }
+    .info-card h3 { max-width: 290px; margin: 0; font-size: 21px; font-weight: 750; line-height: 1.2; letter-spacing: -.02em; }
+    .info-card-copy { display: flex; flex-direction: column; gap: 5px; }
+    .info-card-note { color: currentColor; font-size: 12px; font-weight: 600; line-height: 1.25; opacity: .76; }
+    .info-icon { z-index: 1; width: 48px; height: 48px; padding: 12px; flex: 0 0 48px; border-radius: 15px; color: currentColor; background: rgba(255,255,255,.15); box-shadow: inset 0 1px 0 rgba(255,255,255,.25); }
+    .info-card:nth-child(n+4) .info-icon { background: rgba(255,255,255,.45); box-shadow: inset 0 1px 0 rgba(255,255,255,.72); }
+    .info-icon path, .info-icon rect, .info-icon circle, .info-icon line, .info-icon polyline { vector-effect: non-scaling-stroke; }
+    .welcome-note { color: var(--blue-800); font-size: 18px; font-weight: 750; }
+    .feature { background: var(--blue-100); }
+    .feature-inner { max-width: 1208px; margin: auto; padding: 72px 28px; display: grid; grid-template-columns: .95fr 1.05fr; gap: 64px; align-items: center; }
+    .feature-visual { min-height: 380px; position: relative; overflow: hidden; border-radius: 22px; background: var(--blue-800); display: grid; place-items: center; }
+    .feature-photo-main { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 46%; }
+    .feature-photo-secondary { position: absolute; z-index: 3; right: 22px; bottom: 22px; width: 42%; height: 39%; object-fit: cover; border: 5px solid white; border-radius: 17px 17px 30px 17px; box-shadow: 0 15px 34px rgba(0,20,65,.24); transform: rotate(-5deg); }
+    .feature-visual::before { content: ""; position: absolute; z-index: 1; width: 390px; aspect-ratio: 1; border: 1px solid rgba(255,255,255,.25); border-radius: 50%; }
+    .feature-visual::after { content: ""; position: absolute; z-index: 1; inset: 25px; border: 1px solid rgba(255,255,255,.13); border-radius: 16px; }
+    .feature-number { position: absolute; left: 28px; bottom: 14px; z-index: 2; color: rgba(255,255,255,.94); font-size: 62px; line-height: 1; font-weight: 400; letter-spacing: -.02em; text-shadow: 0 3px 14px rgba(0,0,0,.28); }
+    .feature-graphic { z-index: 1; width: 67%; max-width: 310px; }
+    .feature-copy h2 { max-width: 490px; margin-bottom: 20px; }
+    .feature-copy > p:not(.section-kicker) { max-width: 490px; margin: 0 0 26px; color: var(--muted); font-size: 15px; }
+    .closing-promo { max-width: 650px; margin: 16px 0 0; color: var(--blue-950); font-size: clamp(14px, 1.25vw, 16px); font-weight: 550; line-height: 1.5; }
+    .discipline-title { margin: 22px 0 12px; color: var(--blue-950); font-size: 20px; }
+    .discipline-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin: 0 0 28px; padding: 0; list-style: none; }
+    .discipline-list li { min-width: 0; }
+    .discipline-pill { display: flex; width: 100%; min-height: 58px; height: 100%; align-items: center; justify-content: center; padding: 10px 12px; border: 1px solid rgba(0,32,102,.08); border-radius: 14px; box-shadow: 0 6px 14px rgba(12,37,83,.08), inset 0 1px 0 rgba(255,255,255,.45); font-size: 11px; font-weight: 750; line-height: 1.2; text-align: center; text-transform: uppercase; transition: box-shadow .2s ease, transform .2s ease; }
+    .discipline-pill:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(25,54,89,.16); }
+    .discipline-pill:focus-visible { outline: 3px solid var(--blue-950); outline-offset: 3px; }
+    .discipline-pill--women { color: var(--palette-navy); background: var(--sport-women); }
+    .discipline-pill--men { color: var(--palette-navy); background: var(--sport-men); }
+    .discipline-pill--team { color: var(--palette-navy); background: var(--sport-team); }
+    .discipline-pill--rhythmic { color: var(--palette-navy); background: var(--sport-rhythmic); }
+    .discipline-pill--acro { color: var(--palette-navy); background: var(--sport-acro); }
+    .discipline-pill--aerobic { color: var(--palette-navy); background: var(--sport-aerobic); }
+    .discipline-pill--teamgym { color: var(--palette-navy); background: var(--sport-teamgym); }
+    .discipline-pill--trampoline { color: var(--palette-navy); background: var(--sport-trampoline); }
+    .discipline-pill--dance { color: var(--palette-navy); background: var(--sport-dance); }
+    .discipline-pill--special { color: var(--palette-navy); background: var(--sport-special); }
+    .discipline-pill--stara { color: var(--palette-navy); background: var(--sport-stara); }
+    .social-updates { display: flex; align-items: center; gap: 16px; flex: 0 0 auto; }
+    .social-updates-title { margin: 0; color: var(--blue-950); font-size: 17px; font-weight: 800; }
+    .social-card-grid { display: flex; gap: 9px; }
+    .social-card { width: 58px; height: 58px; display: grid; place-items: center; border: 1px solid rgba(22,34,98,.12); border-radius: 16px; color: white; box-shadow: 0 7px 16px rgba(12,37,83,.12); transition: box-shadow .2s ease, transform .2s ease; }
+    .social-card:hover { transform: translateY(-3px); box-shadow: 0 13px 24px rgba(12,37,83,.18); }
+    .social-card:focus-visible { outline: 3px solid var(--blue-950); outline-offset: 3px; }
+    .social-card-icon { width: 25px; height: 25px; display: grid; place-items: center; color: white; }
+    .social-card-icon svg { display: block; width: 100%; height: 100%; }
+    .social-card--instagram { background: linear-gradient(135deg, #feda75 0%, #fa7e1e 35%, #d62976 68%, #4f5bd5 100%); }
+    .social-card--facebook { background: #1877f2; }
+    .closing { max-width: 1208px; margin: auto; padding: 62px 28px 70px; }
+    .closing-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, .82fr); gap: 48px; align-items: center; }
+    .closing-copy { max-width: none; }
+    .closing h2 { max-width: 650px; font-size: clamp(28px, 3vw, 38px); line-height: 1.08; }
+    .sponsor-area { margin-top: 24px; }
+    .sponsor-area h3 { margin: 0 0 16px; color: var(--blue-950); font-size: clamp(24px, 2.5vw, 29px); font-weight: 850; letter-spacing: .035em; text-transform: uppercase; }
+    .sponsor-logos { display: flex; flex-wrap: wrap; align-items: center; max-width: 540px; gap: 12px; }
+    .sponsor-logo-slot { flex: 0 1 150px; min-height: 84px; padding: 8px; border: 1px dashed rgba(22,34,98,.23); border-radius: 14px; background: rgba(255,255,255,.4); display: grid; place-items: center; }
+    .sponsor-logo-slot img { display: block; width: min(100%, 132px); max-height: 68px; height: auto; object-fit: contain; filter: drop-shadow(0 4px 6px rgba(12,37,83,.1)); }
+    .closing-photo { margin: 0; overflow: hidden; border-radius: 22px; background: var(--blue-100); box-shadow: var(--shadow); }
+    .closing-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; }
+    .closing-photo figcaption { padding: 10px 14px; color: var(--muted); font-size: 11px; }
+    footer { background: var(--blue-950); color: white; }
+    .footer-inner { max-width: 1208px; margin: auto; padding: 32px 28px; display: flex; align-items: center; justify-content: flex-start; gap: 30px; }
+    .footer-inner .brand { width: 100px; height: 100px; overflow: visible; }
+    .footer-inner .brand img { position: static; width: 100%; height: 100%; max-width: 100%; object-fit: contain; filter: none; mix-blend-mode: normal; }
+    .footer-note { flex: 1; color: rgba(255,255,255,.62); font-size: 11px; text-align: left; }
+    .footer-note p { margin: 0 0 7px; }
+    .footer-organizers { display: block; margin-bottom: 9px; color: white; font-size: clamp(18px, 1.8vw, 22px); font-weight: 750; line-height: 1.2; }
+    .footer-organizer-logos { display: flex; flex: 0 0 auto; align-items: center; gap: 20px; }
+    .footer-organizer-logos img { display: block; width: auto; max-width: 92px; height: auto; max-height: 56px; object-fit: contain; }
+    .footer-organizer-logos .footer-logo-voimisteluliitto { position: relative; display: block; flex: 0 0 145px; width: 145px; height: 44px; overflow: hidden; }
+    .footer-organizer-logos .footer-logo-voimisteluliitto img { position: absolute; top: -40px; left: -24px; display: block; width: 206px; max-width: none; height: auto; max-height: none; mix-blend-mode: screen; }
+    .footer-note a { color: white; }
+    @media (max-width: 900px) {
+      .topbar-inner { padding: 12px 22px; }
+      .nav { gap: 14px; }
+      .nav a:nth-child(2), .nav a:nth-child(3), .nav a:nth-child(4) { display: none; }
+      .hero { width: 83.333vw; min-width: 0; }
+      .hero-inner { padding-inline: 28px; grid-template-columns: 1fr .8fr; }
+      .hero-content { min-height: 320px; }
+      .hero-art { min-height: 260px; }
+      .quickbar { width: 83.333vw; min-width: 0; max-width: none; }
+      .section, .feature-inner, .closing { padding-inline: 24px; }
+      .feature-inner { gap: 42px; }
+      .closing-layout { grid-template-columns: minmax(0, 1fr) minmax(260px, .85fr); gap: 28px; }
+      .link-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 650px) {
+      .topbar-inner { min-height: 72px; padding: 10px 18px; }
+      .topbar .brand { width: 72px; height: 72px; }
+      .brand { width: 105px; height: 60px; }
+      .brand img { width: 105px; height: 105px; top: -10px; }
+      .nav a:not(.nav-cta) { display: none; }
+      .nav-cta { padding: 10px 13px; font-size: 11px; }
+      .hero, .hero-inner { min-height: unset; }
+      .hero { width: calc(100% - 32px); margin-top: 16px; border-radius: 18px; }
+      .hero-inner { padding: 31px 20px 46px; display: block; }
+      .hero-content { min-height: 340px; }
+      .hero h1 { font-size: clamp(28px, 8vw, 36px); }
+      .hero-title-main { white-space: normal; }
+      .hero h1 span { font-size: 23px; }
+      .hero-slogan { font-size: clamp(30px, 8vw, 40px); }
+      .hero-copy { font-size: 15px; }
+      .hero-art { min-height: 250px; margin-top: 18px; }
+      .hero-photo-frame { height: 240px; width: min(100%, 320px); }
+      .feature-photo-secondary { right: 16px; bottom: 17px; }
+      .quickbar { width: calc(100% - 32px); margin-top: 12px; padding: 0; }
+      .quickbar-inner { grid-template-columns: 1fr; }
+      .quick-item { min-height: 75px; padding: 14px 19px; }
+      .quick-item + .quick-item { border-left: 0; border-top: 1px solid var(--line); }
+      .quick-icon { width: 38px; height: 38px; }
+      .section { padding: 58px 20px; }
+      .section-heading { display: block; }
+      .social-updates { margin-top: 18px; justify-content: space-between; gap: 8px; }
+      .social-updates-title { font-size: 15px; }
+      .social-card { width: 46px; height: 46px; border-radius: 13px; }
+      .social-card-icon { width: 22px; height: 22px; }
+      .section-intro { margin-top: 17px; }
+      .link-grid { grid-template-columns: 1fr; gap: 10px; }
+      #tapahtuma .info-card { min-height: 104px; padding: 16px; }
+      .feature-inner { padding: 58px 20px; grid-template-columns: 1fr; gap: 32px; }
+      .feature-visual { min-height: 300px; }
+      .closing { padding: 50px 20px 58px; display: block; }
+      .closing-layout { grid-template-columns: 1fr; gap: 28px; }
+      .closing-photo { width: 100%; max-width: 500px; }
+      .footer-organizer-logos { gap: 18px; }
+      .footer-organizer-logos { flex-wrap: wrap; }
+      .footer-organizer-logos .footer-logo-voimisteluliitto { flex-basis: 130px; width: 130px; height: 39px; }
+      .footer-organizer-logos .footer-logo-voimisteluliitto img { top: -36px; left: -22px; width: 185px; }
+      .footer-inner { padding: 32px 20px; align-items: flex-start; flex-direction: column; gap: 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#alku" aria-label="Voimistelupäivät 2027, etusivu">
+        <img src="assets/voimistelupaivat-2027/Logo5-blue-transparent.png" alt="Voimistelupäivät 2027 · Espoo">
+      </a>
+      <nav class="nav" aria-label="Päävalikko">
+        <button class="nav-cta" id="contact-open" type="button" aria-haspopup="dialog" aria-controls="contact-dialog">Ota yhteyttä</button>
+      </nav>
+    </div>
+  </header>
+  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
+    <form method="dialog"><button class="contact-close" type="submit" aria-label="Sulje ikkuna">×</button></form>
+    <h2 id="contact-title">Projektipäälliköt Voimistelupäivät Espoo 2027:</h2>
+    <p><strong>Jassi Koskimies / ESTT</strong><br><strong>Alina Haapalainen-Kamenev / OVO</strong><br>sähköposti: voimistelupaivat (at) ovo.fi</p>
+  </dialog>
+  <main>
+    <section class="hero" id="alku">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div>
+          <div class="hero-content">
+            <h1><span class="hero-title-main">Voimistelupäivät 2027</span><span>Espoo · 10.–13.6.2027</span></h1>
+            <p class="hero-copy">Voimistelupäivät on vuosittain järjestettävä suuri voimistelutapahtuma, jossa eri voimistelulajit kohtaavat ympäri Suomen kilpailemaan, esiintymään, kokemaan ja ennen kaikkea kannustamaan toisiaan.</p>
+            <p class="hero-slogan">Espoo liikkuu voimistellen.</p>
+          </div>
+        </div>
+        <div class="hero-art">
+          <figure class="hero-photo-frame"><img class="hero-photo" src="assets/voimistelupaivat-2027/rings-gymnast.jpg" alt="Voimistelija tekee liikettä renkailla"></figure>
+          <i class="spark one" aria-hidden="true"></i><i class="spark two" aria-hidden="true"></i>
+        </div>
+      </div>
+    </section>
+    <div class="quickbar" aria-label="Tapahtuman perustiedot">
+      <div class="quickbar-inner">
+        <div class="quick-item"><div class="quick-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 3v4M16.5 3v4M4 9h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div><div><p class="quick-label">Ajankohta</p><p class="quick-value">10.–13. kesäkuuta 2027</p></div></div>
+        <div class="quick-item"><div class="quick-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.7"/></svg></div><div><p class="quick-label">Tapahtumapaikat</p><p class="quick-value">Kameleonten · Opinmäen koulu · Tapiolan urheiluhalli</p></div></div>
+        <div class="quick-item"><div class="quick-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19V8l8-4 8 4v11M2.5 20h19M8 11h.01M12 11h.01M16 11h.01M9 20v-5h6v5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><p class="quick-label">Odotamme mukaan</p><p class="quick-value">4 000 päiväkävijää · jopa 6 000 urheilijaa · 8 lajia</p></div></div>
+      </div>
+    </div>
+    <section class="section" id="tapahtuma">
+      <div class="section-heading"><div><h2>Kaikki voimistelu.<br>Yksi viikonloppu.</h2></div><div class="social-updates"><h3 class="social-updates-title">Ajankohtaista kisasta</h3><div class="social-card-grid"><a class="social-card social-card--instagram" href="https://www.instagram.com/voimistelupaivat/" target="_blank" rel="noopener noreferrer" aria-label="Voimistelupäivät Instagramissa"><span class="social-card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.7" cy="6.6" r="1" fill="currentColor"/></svg></span></a><a class="social-card social-card--facebook" href="https://www.facebook.com/voimistelupaivat/" target="_blank" rel="noopener noreferrer" aria-label="Voimistelupäivät Facebookissa"><span class="social-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.7 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5H17V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.5v3h2.8v8h3.4Z"/></svg></span></a></div></div></div>
+      <div class="link-grid">
+        <a class="info-card" href="#info-kisapassit"><svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.5A2.5 2.5 0 0 0 7.5 10h9a2.5 2.5 0 1 0 2.5-2.5V6H5v1.5ZM5 10v8h14v-8"/><path d="M9 6v12M13 13h3"/></svg><div class="info-card-copy"><h3>KISAPASSIT</h3><span class="info-card-note">Lisätietoja tulossa</span></div></a>
+        <a class="info-card" href="majoitus.html"><svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-8M3 15h18v3M21 18v-5a3 3 0 0 0-3-3h-6v5"/><path d="M6 14v-2a2 2 0 0 1 2-2h1a2 2 0 0 1 2 2v2"/></svg><div class="info-card-copy"><h3>MAJOITUS</h3></div></a>
+        <a class="info-card" href="#info-ruokailut"><svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v7M9 3v7M6 7h3M7.5 10v11M16 3c-2 2-3 5-3 8h3v10M16 3v8"/></svg><div class="info-card-copy"><h3>RUOKAILUT</h3><span class="info-card-note">Lisätietoja tulossa</span></div></a>
+        <a class="info-card" href="#info-paikat"><svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15M5.5 8.5h1M17.5 9.5h1"/></svg><div class="info-card-copy"><h3>TAPAHTUMAPAIKAT</h3><span class="info-card-note">Lisätietoja tulossa</span></div></a>
+        <a class="info-card" href="#info-liput"><svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 0 6.5 10h11a2.5 2.5 0 1 0 2.5-2.5V6H4v1.5ZM4 10v8h16v-8"/><path d="M9 6v12M13 13h3"/></svg><div class="info-card-copy"><h3>LIPUNMYYNTI</h3><span class="info-card-note">Lisätietoja tulossa</span></div></a>
+        <a class="info-card" href="#info-oheisohjelma"><svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></svg><div class="info-card-copy"><h3>OHEISTOIMINTA</h3><span class="info-card-note">Lisätietoja tulossa</span></div></a>
+      </div>
+    </section>
+    <section class="feature" id="lajit">
+      <div class="feature-inner">
+        <div class="feature-visual"><img class="feature-photo-main" src="assets/voimistelupaivat-2027/dancers.jpg" alt="Voimistelijat esiintyvät yhdessä värikkäissä asuissa"><span class="feature-number">2027</span><img class="feature-photo-secondary" src="assets/voimistelupaivat-2027/teamgym.jpg" alt="TeamGym-voimistelijat kannustavat toisiaan">
+        </div>
+        <div class="feature-copy"><p class="section-kicker">Lajit kohtaavat Espoossa</p><h2>Huippuhetkiä<br>jokaiselle tasolle.</h2><h3 class="discipline-title">Kilpalajit</h3>
+          <ul class="discipline-list" aria-label="Kilpalajit">
+            <li><a class="discipline-pill discipline-pill--acro" href="#info-akrobatiavoimistelu">AKROBATIAVOIMISTELU</a></li>
+            <li><a class="discipline-pill discipline-pill--team" href="#info-joukkuevoimistelu">JOUKKUEVOIMISTELU</a></li>
+            <li><a class="discipline-pill discipline-pill--aerobic" href="#info-kilpa-aerobic">KILPA-AEROBIC</a></li>
+            <li><a class="discipline-pill discipline-pill--men" href="#info-miesten-telinevoimistelu">MIESTEN TELINEVOIMISTELU</a></li>
+            <li><a class="discipline-pill discipline-pill--women" href="#info-naisten-telinevoimistelu">NAISTEN TELINEVOIMISTELU</a></li>
+            <li><a class="discipline-pill discipline-pill--rhythmic" href="#info-rytminen-voimistelu">RYTMINEN VOIMISTELU</a></li>
+            <li><a class="discipline-pill discipline-pill--special" href="#info-special-olympics">SPECIAL OLYMPICS</a></li>
+            <li><a class="discipline-pill discipline-pill--stara" href="#info-stara">STARA</a></li>
+            <li><a class="discipline-pill discipline-pill--teamgym" href="#info-teamgym">TEAMGYM</a></li>
+            <li><a class="discipline-pill discipline-pill--trampoline" href="#info-trampoliinivoimistelu">TRAMPOLIINIVOIMISTELU</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="closing" id="yhteys"><div class="closing-layout"><div class="closing-copy"><h2>Nähdään Espoossa</h2><p class="closing-promo">Ohjelmassa on muun muassa eri lajien kokeilupisteitä, oheiskilpailuja, disko ja pool partyt – tekemistä ja koettavaa riittää myös kilpailujen ulkopuolella, ja ihan kaikille!</p><div class="sponsor-area"><h3>Tapahtumassa mukana</h3><div class="sponsor-logos"><div class="sponsor-logo-slot"><img src="assets/voimistelupaivat-2027/espoo-liikkuu-transparent-blue-v2.png" alt="Espoo liikkuu -logo" loading="lazy" decoding="async"></div></div></div></div><figure class="closing-photo"><img src="assets/voimistelupaivat-2027/friends.jpg" alt="Kaksi voimistelijaa hymyilee ja osoittaa kohti kameraa" loading="lazy" decoding="async"></figure></div></section>
+  </main>
+  <footer><div class="footer-inner"><a class="brand" href="#alku" aria-label="Takaisin alkuun"><img src="assets/voimistelupaivat-2027/Logo5-blue-transparent.png" alt="Voimistelupäivät 2027 · Espoo"></a><div class="footer-note"><p class="footer-organizers">Järjestäjät Espoon Telinetaiturit ja Olarin Voimistelijat</p><p>10.–13.6.2027 · Espoo</p><p>Kuvat: Jukka Hämeenniemi, Anssi Mäkinen, Linnea Laatikainen, Heidi Lehikoinen ja Sami Ilvonen / Olarin Voimistelijat</p></div><div class="footer-organizer-logos" aria-label="Järjestäjien logot ja Suomen Voimisteluliitto"><img src="assets/voimistelupaivat-2027/ovo-logo-white.png" alt="Olarin Voimistelijat OVO -logo"><img src="assets/voimistelupaivat-2027/estt-logo-white-tight.png" alt="Espoon Telinetaiturit EsTT -logo"><span class="footer-logo-voimisteluliitto"><img src="assets/voimistelupaivat-2027/voimisteluliitto-logo.png" alt="Suomen Voimisteluliitto"></span></div></div></footer>
+  <script>
+    const contactOpen = document.getElementById("contact-open");
+    const contactDialog = document.getElementById("contact-dialog");
+    contactOpen.addEventListener("click", () => contactDialog.showModal());
+    contactDialog.addEventListener("click", (event) => {
+      const bounds = contactDialog.getBoundingClientRect();
+      const inside = event.clientX >= bounds.left && event.clientX <= bounds.right && event.clientY >= bounds.top && event.clientY <= bounds.bottom;
+      if (!inside) contactDialog.close();
+    });
+  </script>
+</body>
+</html>
