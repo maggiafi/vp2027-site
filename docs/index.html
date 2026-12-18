@@ -168,6 +168,10 @@
     .discipline-pill { display: flex; width: 100%; min-height: 58px; height: 100%; align-items: center; justify-content: center; padding: 10px 12px; border: 1px solid rgba(0,32,102,.08); border-radius: 14px; box-shadow: 0 6px 14px rgba(12,37,83,.08), inset 0 1px 0 rgba(255,255,255,.45); font-size: 11px; font-weight: 750; line-height: 1.2; text-align: center; text-transform: uppercase; transition: box-shadow .2s ease, transform .2s ease; }
     .discipline-pill:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(25,54,89,.16); }
     .discipline-pill:focus-visible { outline: 3px solid var(--blue-950); outline-offset: 3px; }
+    .discipline-pill[target="_blank"] { position: relative; padding-top: 24px; padding-bottom: 24px; }
+    .discipline-pill[target="_blank"]::after { content: "↗"; content: "↗" / ""; position: absolute; top: 6px; right: 6px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; color: inherit; background: rgba(22,34,98,.08); font-size: 12px; line-height: 1; transition: transform .24s ease, background .24s ease; }
+    .discipline-pill[target="_blank"]:hover::after { transform: translate(2px,-2px); background: rgba(22,34,98,.16); }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
     .discipline-pill--women { color: var(--palette-navy); background: var(--sport-women); }
     .discipline-pill--men { color: var(--palette-navy); background: var(--sport-men); }
     .discipline-pill--team { color: var(--palette-navy); background: var(--sport-team); }
@@ -331,16 +335,16 @@
         </div>
         <div class="feature-copy"><p class="section-kicker">Lajit kohtaavat Espoossa</p><h2>Huippuhetkiä<br>jokaiselle tasolle.</h2><h3 class="discipline-title">Kilpalajit</h3>
           <ul class="discipline-list" aria-label="Kilpalajit">
-            <li><a class="discipline-pill discipline-pill--acro" href="#info-akrobatiavoimistelu">AKROBATIAVOIMISTELU</a></li>
-            <li><a class="discipline-pill discipline-pill--team" href="#info-joukkuevoimistelu">JOUKKUEVOIMISTELU</a></li>
-            <li><a class="discipline-pill discipline-pill--aerobic" href="#info-kilpa-aerobic">KILPA-AEROBIC</a></li>
-            <li><a class="discipline-pill discipline-pill--men" href="#info-miesten-telinevoimistelu">MIESTEN TELINEVOIMISTELU</a></li>
-            <li><a class="discipline-pill discipline-pill--women" href="#info-naisten-telinevoimistelu">NAISTEN TELINEVOIMISTELU</a></li>
-            <li><a class="discipline-pill discipline-pill--rhythmic" href="#info-rytminen-voimistelu">RYTMINEN VOIMISTELU</a></li>
-            <li><a class="discipline-pill discipline-pill--special" href="#info-special-olympics">SPECIAL OLYMPICS</a></li>
-            <li><a class="discipline-pill discipline-pill--stara" href="#info-stara">STARA</a></li>
-            <li><a class="discipline-pill discipline-pill--teamgym" href="#info-teamgym">TEAMGYM</a></li>
-            <li><a class="discipline-pill discipline-pill--trampoline" href="#info-trampoliinivoimistelu">TRAMPOLIINIVOIMISTELU</a></li>
+            <li><a class="discipline-pill discipline-pill--acro" href="https://kisanet.fi/#/event/details/5635/summary" target="_blank">AKROBATIAVOIMISTELU<span class="visually-hidden"> (avautuu uuteen välilehteen)</span></a></li>
+            <li><a class="discipline-pill discipline-pill--team" href="https://kisanet.fi/#/event/details/5542/summary" target="_blank">JOUKKUEVOIMISTELU<span class="visually-hidden"> (avautuu uuteen välilehteen)</span></a></li>
+            <li><a class="discipline-pill discipline-pill--aerobic" href="https://kisanet.fi/#/event/details/5543/summary" target="_blank">KILPA-AEROBIC<span class="visually-hidden"> (avautuu uuteen välilehteen)</span></a></li>
+            <li><a class="discipline-pill discipline-pill--men" href="https://kisanet.fi/#/event/details/5544/summary" target="_blank">MIESTEN TELINEVOIMISTELU<span class="visually-hidden"> (avautuu uuteen välilehteen)</span></a></li>
+            <li><a class="discipline-pill discipline-pill--women" href="https://kisanet.fi/#/event/details/5544/summary" target="_blank">NAISTEN TELINEVOIMISTELU<span class="visually-hidden"> (avautuu uuteen välilehteen)</span></a></li>
+            <li><a class="discipline-pill discipline-pill--rhythmic" href="https://kisanet.fi/#/event/details/5283/summary" target="_blank">RYTMINEN VOIMISTELU<span class="visually-hidden"> (avautuu uuteen välilehteen)</span></a></li>
+            <li><a class="discipline-pill discipline-pill--special" href="https://kisanet.fi/#/event/details/5283/summary" target="_blank">SPECIAL OLYMPICS<span class="visually-hidden"> (avautuu uuteen välilehteen)</span></a></li>
+            <li><a class="discipline-pill discipline-pill--stara" href="https://kisanet.fi" target="_blank">STARA<span class="visually-hidden"> (avautuu uuteen välilehteen)</span></a></li>
+            <li><a class="discipline-pill discipline-pill--teamgym" href="https://kisanet.fi/#/event/details/5551/summary" target="_blank">TEAMGYM<span class="visually-hidden"> (avautuu uuteen välilehteen)</span></a></li>
+            <li><a class="discipline-pill discipline-pill--trampoline" href="https://kisanet.fi/#/event/details/5562/summary" target="_blank">TRAMPOLIINIVOIMISTELU<span class="visually-hidden"> (avautuu uuteen välilehteen)</span></a></li>
           </ul>
         </div>
       </div>
